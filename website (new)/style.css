@@ -1,0 +1,180 @@
+/* FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary-color: #ff9900; /* Neon Green */
+    --secondary-color: #f7f7f7;
+    --background-color: #0d1117;
+    --card-background: #161b22;
+    --border-color: #30363d;
+    --font-family-code: 'Fira Code', 'Courier New', monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f7f2e8;
+    color: #222;
+}
+
+/* HEADER */
+header {
+    /* background: linear-gradient(135deg, #000, #4d0000); */
+    background-image:url(reogponorog.jpg);
+    color: gold;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 5px solid gold;
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+header h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #fbd46d;
+}
+
+/* NAV */
+nav {
+    background: #111;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    border-bottom: 3px solid gold;
+}
+
+nav a {
+    color: gold;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    transform: scale(1.1);
+}
+
+/* SECTION */
+.content-section {
+    background: white;
+    margin: 40px auto;
+    padding: 25px;
+    width: 90%;
+    max-width: 900px;
+    border-radius: 12px;
+    border-left: 6px solid goldenrod;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+.btn-n {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background: var(--primary-color);
+    border-radius: 40px;
+    box-shadow: 0 0 10px var(--primary-color);
+    font-size: 1rem;
+    color: var(--background-color);
+    letter-spacing: 1px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.5s ease;
+}
+
+/* BUTTON */
+button {
+    padding: 10px 18px;
+    background: #5a0000;
+    border: none;
+    color: gold;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #7a0000;
+}
+
+/* TOKOH CARDS */
+.card-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.tokoh-card {
+    flex: 1 1 calc(33% - 20px);
+    background: #fffdf5;
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid #e0c38c;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tokoh-card:hover {
+    background: #fff3d4;
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* MUSIK */
+#musik-list li {
+    background: #eee;
+    padding: 10px;
+    margin: 8px 0;
+    border-left: 5px solid #8b0000;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#musik-list li:hover {
+    background: #ffe4b3;
+}
+
+/* GALERI */
+.galeri-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.galeri-item {
+    text-align: center;
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.galeri-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: gold;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+.hidden { display: none; }
